@@ -61,6 +61,15 @@ ClearTrade AI is a **Generative AI-powered investment protection tool** that hel
 - **Hackathon Relevance:** Demonstrates how **GenAI (Gemini + LLMs)** can fight misinformation in a high-impact domain.  
 
 ---
+##📖 Project Brief
+-**ClearTrade AI is a GenAI-powered prototype that combines investment safety + misinformation detection.
+-**Unlike traditional portfolio trackers, it not only monitors performance but also:
+-**Flags suspicious news/social hype.
+-**Explains why something may be risky or misleading (via Gemini).
+-**Provides safe, SEBI-friendly alternatives.
+-**Offers personalized AI chat for simple and actionable guidance.
+
+👉 With ClearTrade AI, retail investors can make informed, safe, and transparent decisions while learning how to spot misinformation themselves. 
 
 ## ⚙️ Setup Instructions  
 
@@ -78,12 +87,4 @@ pip install -r requirements.txt
 python src/main.py
 
 
-##📖 Project Brief
--**ClearTrade AI is a GenAI-powered prototype that combines investment safety + misinformation detection.
--**Unlike traditional portfolio trackers, it not only monitors performance but also:
--**Flags suspicious news/social hype.
--**Explains why something may be risky or misleading (via Gemini).
--**Provides safe, SEBI-friendly alternatives.
--**Offers personalized AI chat for simple and actionable guidance.
-
-👉 With ClearTrade AI, retail investors can make informed, safe, and transparent decisions while learning how to spot misinformation themselves.  
+ 
